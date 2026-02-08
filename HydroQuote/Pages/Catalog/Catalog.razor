@@ -1,0 +1,329 @@
+﻿@using HydroQuote.Utils
+
+@page "/catalog"
+@inject HydroQuote.Services.CatalogService CatalogService
+
+<h3>Katalog materiałów i usług</h3>
+
+<div class="row g-3 mb-3">
+    <div class="col-12 col-md-4">
+        <input class="form-control" placeholder="Szukaj..." @bind="q" @bind:event="oninput" />
+    </div>
+
+    <div class="col-12 col-md-3">
+        <select class="form-select" @bind="typeFilter">
+            <option value="">Wszystko</option>
+            <option value="Material">Materiały</option>
+            <option value="Service">Usługi</option>
+        </select>
+    </div>
+
+    <div class="col-6 col-md-2">
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" @bind="includeUser" />
+            <label class="form-check-label">Moja baza</label>
+        </div>
+    </div>
+
+    <div class="col-6 col-md-2">
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" @bind="includeBuiltIn" />
+            <label class="form-check-label">Wbudowana</label>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-1">
+        <button class="btn btn-primary w-100" @onclick="Load">Szukaj</button>
+    </div>
+</div>
+
+<div class="card mb-3">
+    <div class="card-body">
+        <h5>Dodaj nową pozycję (moja baza)</h5>
+
+        <div class="row g-2">
+            <div class="col-12 col-md-2">
+                <select class="form-select" @bind="newItem.Type">
+                    <option value="Material">Materiał</option>
+                    <option value="Service">Usługa</option>
+                </select>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <input class="form-control" placeholder="Nazwa" @bind="newItem.Name" />
+            </div>
+
+            <div class="col-6 col-md-2">
+                <input class="form-control" placeholder="Jm (np. szt, m, kpl)" @bind="newItem.Unit" />
+            </div>
+
+            <div class="col-6 col-md-2">
+                <input class="form-control" placeholder="Cena netto" @bind="newNetPrice" />
+            </div>
+
+            <div class="col-6 col-md-1">
+                <input class="form-control" placeholder="VAT" @bind="newVat" />
+            </div>
+
+            <div class="col-6 col-md-1">
+                <button class="btn btn-success w-100" @onclick="Add">+</button>
+            </div>
+        </div>
+
+        @if (!string.IsNullOrWhiteSpace(addStatus))
+        {
+            <div class="mt-2">@addStatus</div>
+        }
+    </div>
+</div>
+
+@if (items is null)
+{
+    <p>Wpisz kryteria i kliknij Szukaj.</p>
+}
+else if (items.Count == 0)
+{
+    <p>Brak wyników.</p>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-sm align-middle">
+            <thead>
+                <tr>
+                    <th>Nazwa</th>
+                    <th>Typ</th>
+                    <th>Jm</th>
+                    <th>Cena netto</th>
+                    <th>VAT</th>
+                    <th>Źródło</th>
+                    <th style="width: 180px;"></th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var it in items)
+                {
+                    <tr>
+                        <td>@it.Name</td>
+                        <td>@it.Type</td>
+                        <td>@it.Unit</td>
+                        <td>@it.DefaultNetPrice</td>
+                        <td>@it.VatRate</td>
+                        <td>@it.Source</td>
+                        <td>
+                            @if (it.Source == HydroQuote.Models.PriceSource.User)
+                            {
+                                <button class="btn btn-outline-secondary btn-sm me-2" @onclick="() => StartEdit(it.Id)">Edytuj</button>
+                                <button class="btn btn-outline-danger btn-sm" @onclick="() => Delete(it.Id)">Usuń</button>
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
+
+@if (editModel is not null)
+{
+    <div class="card mt-3">
+        <div class="card-body">
+            <h5>Edycja pozycji (moja baza)</h5>
+
+            <EditForm Model="@editModel" OnValidSubmit="SaveEdit">
+                <DataAnnotationsValidator />
+                <ValidationSummary />
+
+                <div class="row g-2">
+                    <div class="col-12 col-md-2">
+                        <label class="form-label">Typ</label>
+                        <select class="form-select" @bind="editModel.Type">
+                            <option value="Material">Materiał</option>
+                            <option value="Service">Usługa</option>
+                        </select>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <label class="form-label">Nazwa</label>
+                        <InputText class="form-control" @bind-Value="editModel.Name" />
+                    </div>
+
+                    <div class="col-6 col-md-2">
+                        <label class="form-label">Jednostka</label>
+                        <InputText class="form-control" @bind-Value="editModel.Unit" />
+                    </div>
+
+                    <div class="col-6 col-md-2">
+                        <label class="form-label">Cena netto</label>
+                        <InputNumber class="form-control" @bind-Value="editModel.DefaultNetPrice" />
+                    </div>
+
+                    <div class="col-6 col-md-1">
+                        <label class="form-label">VAT</label>
+                        <InputNumber class="form-control" @bind-Value="editModel.VatRate" />
+                    </div>
+
+                    <div class="col-6 col-md-1 d-flex align-items-end">
+                        <div class="form-check">
+                            <InputCheckbox class="form-check-input" @bind-Value="editModel.IsFavorite" />
+                            <label class="form-check-label">⭐</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-3">
+                    <button class="btn btn-primary me-2" type="submit">Zapisz</button>
+                    <button class="btn btn-outline-secondary" type="button" @onclick="CancelEdit">Anuluj</button>
+
+                    @if (!string.IsNullOrWhiteSpace(editStatus))
+                    {
+                        <span class="ms-3">@editStatus</span>
+                    }
+                </div>
+            </EditForm>
+        </div>
+    </div>
+}
+
+@code {
+    string q = "";
+    string typeFilter = "";
+    bool includeBuiltIn = true;
+    bool includeUser = true;
+
+    List<HydroQuote.Models.PriceItem>? items;
+
+    HydroQuote.Models.PriceItem newItem = new()
+    {
+        Type = HydroQuote.Models.PriceItemType.Material,
+        Unit = "szt",
+        VatRate = 23m
+    };
+
+    string newNetPrice = "0";
+    string newVat = "23";
+    string? addStatus;
+
+    HydroQuote.Models.PriceItem? editModel;
+    string? editStatus;
+
+    async Task Load()
+    {
+        HydroQuote.Models.PriceItemType? t = typeFilter switch
+        {
+            "Material" => HydroQuote.Models.PriceItemType.Material,
+            "Service" => HydroQuote.Models.PriceItemType.Service,
+            _ => null
+        };
+
+        items = await CatalogService.SearchAsync(q, t, includeBuiltIn, includeUser);
+    }
+
+    async Task Add()
+    {
+        addStatus = null;
+
+        if (string.IsNullOrWhiteSpace(newItem.Name))
+        {
+            addStatus = "Podaj nazwę.";
+            return;
+        }
+
+        if (!decimal.TryParse(newNetPrice.Replace(',', '.'), System.Globalization.NumberStyles.Any,
+            System.Globalization.CultureInfo.InvariantCulture, out var net))
+        {
+            addStatus = "Niepoprawna cena netto.";
+            return;
+        }
+
+        if (!decimal.TryParse(newVat.Replace(',', '.'), System.Globalization.NumberStyles.Any,
+            System.Globalization.CultureInfo.InvariantCulture, out var vat))
+        {
+            addStatus = "Niepoprawny VAT.";
+            return;
+        }
+
+        newItem.DefaultNetPrice = net;
+        newItem.VatRate = vat;
+
+        await CatalogService.AddUserItemAsync(newItem);
+
+        addStatus = "Dodano.";
+
+        newItem = new HydroQuote.Models.PriceItem
+        {
+            Type = HydroQuote.Models.PriceItemType.Material,
+            Unit = "szt",
+            VatRate = 23m
+        };
+        newNetPrice = "0";
+        newVat = "23";
+
+        await Load();
+    }
+
+    async Task Delete(int id)
+    {
+        await CatalogService.DeleteUserItemAsync(id);
+        await Load();
+    }
+
+    async Task StartEdit(int id)
+    {
+        editStatus = null;
+        var item = await CatalogService.GetUserItemByIdAsync(id);
+
+        if (item is null)
+        {
+            editStatus = "Nie znaleziono pozycji do edycji.";
+            return;
+        }
+
+        editModel = new HydroQuote.Models.PriceItem
+        {
+            Id = item.Id,
+            Type = item.Type,
+            Name = item.Name,
+            Unit = item.Unit,
+            DefaultNetPrice = item.DefaultNetPrice,
+            VatRate = item.VatRate,
+            IsFavorite = item.IsFavorite,
+            Source = item.Source
+        };
+    }
+
+    async Task SaveEdit()
+    {
+        if (editModel is null) return;
+
+        if (string.IsNullOrWhiteSpace(editModel.Name))
+        {
+            editStatus = "Nazwa nie może być pusta.";
+            return;
+        }
+
+        if (editModel.DefaultNetPrice < 0)
+        {
+            editStatus = "Cena nie może być ujemna.";
+            return;
+        }
+
+        if (editModel.VatRate < 0 || editModel.VatRate > 99)
+        {
+            editStatus = "VAT wygląda niepoprawnie.";
+            return;
+        }
+
+        await CatalogService.UpdateUserItemAsync(editModel);
+        editStatus = "Zapisano.";
+
+        await Load();
+        editModel = null;
+    }
+
+    void CancelEdit()
+    {
+        editModel = null;
+        editStatus = null;
+    }
+}

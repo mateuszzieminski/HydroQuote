@@ -1,0 +1,29 @@
+﻿@page "/estimates/{Id:int}/duplicate"
+@inject HydroQuote.Services.EstimateService EstimateService
+@inject NavigationManager Nav
+
+<h3>Duplikowanie wyceny</h3>
+
+@if (!string.IsNullOrWhiteSpace(status))
+{
+    <p>@status</p>
+}
+
+@code {
+    [Parameter] public int Id { get; set; }
+    string? status;
+
+    protected override async Task OnInitializedAsync()
+    {
+        status = "Tworzę kopię...";
+        var newId = await EstimateService.DuplicateEstimateAsync(Id);
+
+        if (newId is null)
+        {
+            status = "Nie znaleziono wyceny.";
+            return;
+        }
+
+        Nav.NavigateTo($"/estimates/{newId}");
+    }
+}

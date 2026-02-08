@@ -1,0 +1,458 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\services\\catalogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:services\\catalogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\pages\\catalog\\catalog.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:pages\\catalog\\catalog.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\utils\\namenormalizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:utils\\namenormalizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\models\\priceitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:models\\priceitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\pages\\estimates\\new.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:pages\\estimates\\new.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\pages\\estimates\\duplicate.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:pages\\estimates\\duplicate.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\services\\estimateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:services\\estimateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\shared\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:shared\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\pages\\estimates\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:pages\\estimates\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\pages\\estimates\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:pages\\estimates\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\pages\\catalog\\import.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:pages\\catalog\\import.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\pages\\company.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:pages\\company.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\shared\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:shared\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\pages\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:pages\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\services\\excelimportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:services\\excelimportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\models\\estimateline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:models\\estimateline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\models\\estimate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:models\\estimate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\models\\companyprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:models\\companyprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|c:\\users\\mateusz\\documents\\github\\hydroquote\\hydroquote\\hydroquote.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{369202E5-3579-9C98-55F9-2A09437C3BFC}|HydroQuote.csproj|solutionrelative:hydroquote.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NameNormalizer.cs",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Utils\\NameNormalizer.cs",
+              "RelativeDocumentMoniker": "Utils\\NameNormalizer.cs",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Utils\\NameNormalizer.cs",
+              "RelativeToolTip": "Utils\\NameNormalizer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T09:24:28.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "New.razor",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Pages\\Estimates\\New.razor",
+              "RelativeDocumentMoniker": "Pages\\Estimates\\New.razor",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Pages\\Estimates\\New.razor",
+              "RelativeToolTip": "Pages\\Estimates\\New.razor",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAcwMYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-07T11:56:09.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Import.razor",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Pages\\Catalog\\Import.razor",
+              "RelativeDocumentMoniker": "Pages\\Catalog\\Import.razor",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Pages\\Catalog\\Import.razor",
+              "RelativeToolTip": "Pages\\Catalog\\Import.razor",
+              "ViewState": "AgIAADUAAAAAAAAAAADgv1AAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-07T11:44:21.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PdfService.cs",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Services\\PdfService.cs",
+              "RelativeDocumentMoniker": "Services\\PdfService.cs",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Services\\PdfService.cs",
+              "RelativeToolTip": "Services\\PdfService.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAswHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T10:49:14.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ExcelImportService.cs",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Services\\ExcelImportService.cs",
+              "RelativeDocumentMoniker": "Services\\ExcelImportService.cs",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Services\\ExcelImportService.cs",
+              "RelativeToolTip": "Services\\ExcelImportService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAswD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T10:48:53.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CatalogService.cs",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Services\\CatalogService.cs",
+              "RelativeDocumentMoniker": "Services\\CatalogService.cs",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Services\\CatalogService.cs",
+              "RelativeToolTip": "Services\\CatalogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T10:47:25.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Shared\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Shared\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Shared\\NavMenu.razor",
+              "RelativeToolTip": "Shared\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-07T11:37:36.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T10:49:33.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PriceItem.cs",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Models\\PriceItem.cs",
+              "RelativeDocumentMoniker": "Models\\PriceItem.cs",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Models\\PriceItem.cs",
+              "RelativeToolTip": "Models\\PriceItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T10:44:15.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Catalog.razor",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Pages\\Catalog\\Catalog.razor",
+              "RelativeDocumentMoniker": "Pages\\Catalog\\Catalog.razor",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Pages\\Catalog\\Catalog.razor",
+              "RelativeToolTip": "Pages\\Catalog\\Catalog.razor",
+              "ViewState": "AgIAACEBAAAAAAAAAAAswDoBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-07T11:18:56.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Details.razor",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Pages\\Estimates\\Details.razor",
+              "RelativeDocumentMoniker": "Pages\\Estimates\\Details.razor",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Pages\\Estimates\\Details.razor",
+              "RelativeToolTip": "Pages\\Estimates\\Details.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-07T11:56:47.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA8wCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T10:46:00.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Pages\\Estimates\\Index.razor",
+              "RelativeDocumentMoniker": "Pages\\Estimates\\Index.razor",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Pages\\Estimates\\Index.razor",
+              "RelativeToolTip": "Pages\\Estimates\\Index.razor",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-07T12:33:10.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Duplicate.razor",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Pages\\Estimates\\Duplicate.razor",
+              "RelativeDocumentMoniker": "Pages\\Estimates\\Duplicate.razor",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Pages\\Estimates\\Duplicate.razor",
+              "RelativeToolTip": "Pages\\Estimates\\Duplicate.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-07T12:35:05.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EstimateService.cs",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Services\\EstimateService.cs",
+              "RelativeDocumentMoniker": "Services\\EstimateService.cs",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Services\\EstimateService.cs",
+              "RelativeToolTip": "Services\\EstimateService.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAADwv5IAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T10:48:25.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\_Imports.razor",
+              "RelativeDocumentMoniker": "_Imports.razor",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\_Imports.razor",
+              "RelativeToolTip": "_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-07T11:24:20.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Pages\\Index.razor",
+              "RelativeDocumentMoniker": "Pages\\Index.razor",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Pages\\Index.razor",
+              "RelativeToolTip": "Pages\\Index.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-07T11:40:13.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Company.razor",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Pages\\Company.razor",
+              "RelativeDocumentMoniker": "Pages\\Company.razor",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Pages\\Company.razor",
+              "RelativeToolTip": "Pages\\Company.razor",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvzsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-07T11:46:51.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Pages\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Pages\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-07T11:33:36.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Shared\\MainLayout.razor",
+              "RelativeDocumentMoniker": "Shared\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Shared\\MainLayout.razor",
+              "RelativeToolTip": "Shared\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-07T11:36:58.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\App.razor",
+              "RelativeDocumentMoniker": "App.razor",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\App.razor",
+              "RelativeToolTip": "App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-07T11:38:02.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-07T10:46:19.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EstimateLine.cs",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Models\\EstimateLine.cs",
+              "RelativeDocumentMoniker": "Models\\EstimateLine.cs",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Models\\EstimateLine.cs",
+              "RelativeToolTip": "Models\\EstimateLine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T10:45:24.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Estimate.cs",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Models\\Estimate.cs",
+              "RelativeDocumentMoniker": "Models\\Estimate.cs",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Models\\Estimate.cs",
+              "RelativeToolTip": "Models\\Estimate.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T10:45:02.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CompanyProfile.cs",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Models\\CompanyProfile.cs",
+              "RelativeDocumentMoniker": "Models\\CompanyProfile.cs",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Models\\CompanyProfile.cs",
+              "RelativeToolTip": "Models\\CompanyProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T10:44:39.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Models\\Enums.cs",
+              "RelativeDocumentMoniker": "Models\\Enums.cs",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\Models\\Enums.cs",
+              "RelativeToolTip": "Models\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T10:43:48.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "HydroQuote.csproj",
+              "DocumentMoniker": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\HydroQuote.csproj",
+              "RelativeDocumentMoniker": "HydroQuote.csproj",
+              "ToolTip": "C:\\Users\\mateusz\\Documents\\GitHub\\HydroQuote\\HydroQuote\\HydroQuote.csproj",
+              "RelativeToolTip": "HydroQuote.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-07T10:31:19.394Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

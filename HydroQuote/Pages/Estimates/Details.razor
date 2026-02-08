@@ -1,0 +1,35 @@
+﻿@page "/estimates/{Id:int}"
+@inject HydroQuote.Services.EstimateService EstimateService
+
+<h3>Wycena</h3>
+
+@if (estimate is null)
+{
+    <p>Ładowanie...</p>
+}
+else
+{
+    <p><b>Numer:</b> @estimate.Number</p>
+    <p><b>Klient:</b> @estimate.ClientName</p>
+    <p><b>Projekt:</b> @estimate.ProjectName</p>
+
+    <div class="mb-3">
+        <a class="btn btn-primary" href="@PdfUrl" target="_blank">Otwórz PDF</a>
+        <a class="btn btn-outline-secondary ms-2" href="@PdfUrl" download>Pobierz PDF</a>
+    </div>
+
+    <iframe src="@PdfUrl" style="width:100%; height:80vh;"></iframe>
+}
+
+@code {
+    [Parameter] public int Id { get; set; }
+
+    HydroQuote.Models.Estimate? estimate;
+
+    string PdfUrl => $"/estimates/{Id}/pdf";
+
+    protected override async Task OnInitializedAsync()
+    {
+        estimate = await EstimateService.GetEstimateAsync(Id);
+    }
+}

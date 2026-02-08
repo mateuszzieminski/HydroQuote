@@ -1,0 +1,91 @@
+﻿@page "/import"
+@using HydroQuote.Models
+@inject HydroQuote.Services.ExcelImportService ExcelImportService
+@inject HydroQuote.Services.CatalogService CatalogService
+
+<h3>Import cennika z Excela</h3>
+
+<p>Kolumny (wiersz 1 = nagłówki): <b>Type</b>, <b>Name</b>, <b>Unit</b>, <b>NetPrice</b>, <b>Vat</b></p>
+
+<InputFile OnChange="OnFileSelected" accept=".xlsx" />
+
+@if (!string.IsNullOrWhiteSpace(status))
+{
+    <div class="mt-2">@status</div>
+}
+
+@if (preview is not null && preview.Count > 0)
+{
+    <h5 class="mt-3">Podgląd (pierwsze 20)</h5>
+
+    <table class="table table-sm">
+        <thead>
+            <tr>
+                <th>Type</th>
+                <th>Name</th>
+                <th>Unit</th>
+                <th>NetPrice</th>
+                <th>Vat</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var r in preview.Take(20))
+            {
+                <tr>
+                    <td>@r.Type</td>
+                    <td>@r.Name</td>
+                    <td>@r.Unit</td>
+                    <td>@r.NetPrice</td>
+                    <td>@r.Vat</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <button class="btn btn-primary" @onclick="DoImport">Importuj (dodaj/aktualizuj)</button>
+}
+
+@code {
+    private List<HydroQuote.Services.ExcelImportService.ImportRow>? preview;
+    private string? status;
+
+    private async Task OnFileSelected(InputFileChangeEventArgs e)
+    {
+        status = null;
+        preview = null;
+
+        var file = e.File;
+        if (file is null) return;
+
+        using var ms = new MemoryStream();
+        await file.OpenReadStream(maxAllowedSize: 10 * 1024 * 1024).CopyToAsync(ms);
+
+        try
+        {
+            preview = ExcelImportService.Parse(ms.ToArray());
+            status = $"Wczytano: {preview.Count} pozycji.";
+        }
+        catch (Exception ex)
+        {
+            status = $"Błąd: {ex.Message}";
+        }
+    }
+
+    private async Task DoImport()
+    {
+        if (preview is null) return;
+
+        var items = preview.Select(r => new PriceItem
+        {
+            Type = r.Type,
+            Name = r.Name,
+            Unit = r.Unit,
+            DefaultNetPrice = r.NetPrice,
+            VatRate = r.Vat,
+            Source = PriceSource.User
+        }).ToList();
+
+        var (inserted, updated) = await CatalogService.UpsertUserItemsAsync(items);
+        status = $"Import zakończony. Dodano: {inserted}, zaktualizowano: {updated}.";
+    }
+}

@@ -1,0 +1,59 @@
+﻿@page "/company"
+@inject HydroQuote.Services.EstimateService EstimateService
+
+<h3>Dane firmy</h3>
+
+@if (model is null)
+{
+    <p>Ładowanie...</p>
+}
+else
+{
+    <EditForm Model="@model" OnValidSubmit="Save">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+
+        <div class="mb-3">
+            <label class="form-label">Nazwa firmy</label>
+            <InputText class="form-control" @bind-Value="model.CompanyName" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Telefon</label>
+            <InputText class="form-control" @bind-Value="model.Phone" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Email</label>
+            <InputText class="form-control" @bind-Value="model.Email" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Adres</label>
+            <InputText class="form-control" @bind-Value="model.Address" />
+        </div>
+
+        <button class="btn btn-primary">Zapisz</button>
+        @if (!string.IsNullOrWhiteSpace(status))
+        {
+            <span class="ms-3">@status</span>
+        }
+    </EditForm>
+}
+
+@code {
+    HydroQuote.Models.CompanyProfile? model;
+    string? status;
+
+    protected override async Task OnInitializedAsync()
+    {
+        model = await EstimateService.GetCompanyAsync();
+    }
+
+    async Task Save()
+    {
+        if (model is null) return;
+        await EstimateService.SaveCompanyAsync(model);
+        status = "Zapisano.";
+    }
+}

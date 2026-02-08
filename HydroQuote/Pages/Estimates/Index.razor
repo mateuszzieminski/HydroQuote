@@ -1,0 +1,54 @@
+﻿@page "/estimates"
+@inject HydroQuote.Services.EstimateService EstimateService
+
+<h3>Wyceny</h3>
+
+@if (items is null)
+{
+    <p>Ładowanie...</p>
+}
+else if (items.Count == 0)
+{
+    <p>Brak wycen.</p>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-sm align-middle">
+            <thead>
+                <tr>
+                    <th>Numer</th>
+                    <th>Klient</th>
+                    <th>Projekt</th>
+                    <th>Data</th>
+                    <th style="width: 260px;"></th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var e in items)
+                {
+                    <tr>
+                        <td>@e.Number</td>
+                        <td>@e.ClientName</td>
+                        <td>@e.ProjectName</td>
+                        <td>@e.CreatedAtUtc.ToLocalTime().ToString("yyyy-MM-dd HH:mm")</td>
+                        <td>
+                            <a class="btn btn-outline-primary btn-sm me-2" href="@($"/estimates/{e.Id}")">Szczegóły</a>
+                            <a class="btn btn-outline-secondary btn-sm me-2" href="@($"/estimates/{e.Id}/pdf")" target="_blank">PDF</a>
+                            <a class="btn btn-outline-success btn-sm" href="@($"/estimates/{e.Id}/duplicate")">Duplikuj</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
+
+@code {
+    List<HydroQuote.Models.Estimate>? items;
+
+    protected override async Task OnInitializedAsync()
+    {
+        items = await EstimateService.GetLatestEstimatesAsync(50);
+    }
+}
